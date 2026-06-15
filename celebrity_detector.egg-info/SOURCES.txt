@@ -1,0 +1,9 @@
+setup.py
+app/__init__.py
+app/utils/__init__.py
+celebrity_detector.egg-info/PKG-INFO
+celebrity_detector.egg-info/SOURCES.txt
+celebrity_detector.egg-info/dependency_links.txt
+celebrity_detector.egg-info/requires.txt
+celebrity_detector.egg-info/top_level.txt
+static/__init__.py
